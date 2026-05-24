@@ -1,0 +1,13 @@
+{
+  "name": "openclaw",
+  "version": "1.0.0",
+  "description": "Skills for building OpenClaw plugins and working with OpenClaw CLI configuration",
+  "author": {
+    "name": "Adam Kalsey",
+    "email": "adam.kalsey@signalwire.com"
+  },
+  "homepage": "https://github.com/akalsey/claude-openclaw",
+  "repository": "https://github.com/akalsey/claude-openclaw",
+  "license": "MIT",
+  "keywords": ["openclaw", "plugins", "cli", "configuration"]
+}
